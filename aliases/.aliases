@@ -20,3 +20,8 @@ alias vg='valgrind'
 alias gccw='gcc -Wall -Wextra -Wpedantic'
 alias g++w='g++ -Wall -Wextra -Wpedantic'
 alias agcc='arm-none-eabi-gcc'
+
+alias zzz='sudo zzz',
+alias ZZZ='sudo ZZZ',
+alias poweroff='sudo poweroff',
+alias reboot='sudo reboot'

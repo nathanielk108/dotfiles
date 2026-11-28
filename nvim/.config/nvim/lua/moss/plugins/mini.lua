@@ -2,6 +2,10 @@ return {
   "nvim-mini/mini.nvim",
   version = "*",
   config = function()
+    require("mini.icons").setup({
+      style = 'glyph',
+    })
+
     require("mini.align").setup({
       mappings = {
         start = "<leader>a",

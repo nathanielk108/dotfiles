@@ -3,5 +3,3 @@ require("moss.lazy")
 require("moss.colors")
 require("moss.keymaps")
 require("moss.auto")
-
-

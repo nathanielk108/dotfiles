@@ -16,23 +16,23 @@ return {
     end,
   },
   {
-    "kdheepak/monochrome.nvim",
-    priority = 1000,
-  },
-  {
-    "blazkowolf/gruber-darker.nvim",
-    priority = 1000,
-  },
-  {
-    "jesseleite/nvim-noirbuddy",
-    dependencies = {
-      { "tjdevries/colorbuddy.nvim" },
-    },
+    "zenbones-theme/zenbones.nvim",
+    dependencies = "rktjmp/lush.nvim",
     lazy = false,
     priority = 1000,
+    config = function()
+      vim.g.zenbones = {
+        darkness = 'warm',
+      }
+    end,
   },
   {
-    "ring0-rootkit/ring0-dark.nvim",
-    priority = 1000, -- Make sure to load this before all the other start plugins.
+    "ficcdaf/ashen.nvim",
+    lazy = false,
+    priority = 1000,
+    -- configuration is optional!
+    opts = {
+      -- your settings here
+    },
   },
 }
